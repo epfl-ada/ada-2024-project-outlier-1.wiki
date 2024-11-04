@@ -19,4 +19,5 @@ Tasks done:
 - tried other methods than transformers to dw models --> fail ❎
 - downloaded smaller models ✔️ ahahah in fact no :negative_squared_cross_mark: 
 - still trying to make it run locally ❎
-- trying to make google collab suffer instead of my machine: not enough RAM
+- trying to make google collab suffer instead of my machine: not enough RAM :negative_squared_cross_mark: 
+- trying to make noto suffer instead of my machine: works! :heavy_check_mark: -> could dw gpt2 and Mistral 7B instruct v0.3
