@@ -21,3 +21,12 @@ Tasks done:
 - still trying to make it run locally ❎
 - trying to make google collab suffer instead of my machine: not enough RAM :negative_squared_cross_mark: 
 - trying to make noto suffer instead of my machine: works! :heavy_check_mark: -> could dw gpt2 and Mistral 7B instruct v0.3
+- ran gpt2 locally (still running atm)
+
+Pbs solved :heavy_check_mark::
+- made my GPU work (or not, I don't really know)
+- found a method to host on a localhost websocket using lmql.serve function -> don't need docker
+- find out that if I close everything but codium on my PC, I can dw relatively large models :heavy_check_mark: 
+
+Pbs encountered:
+- take ages to run my code, don't know why yet. Just hope it's not because of my small question to the LLM. Answer when he'll be down
