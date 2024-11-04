@@ -17,5 +17,6 @@ Pbs encountered:
 Tasks done:
 - achieve several bluescreens ✔️
 - tried other methods than transformers to dw models --> fail ❎
-- downloaded smaller models ✔️
+- downloaded smaller models ✔️ ahahah in fact no :negative_squared_cross_mark: 
 - still trying to make it run locally ❎
+- trying to make google collab suffer instead of my machine: not enough RAM
