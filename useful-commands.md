@@ -1,0 +1,6 @@
+see used ports: sudo lsof -i -P -n
+shutdown a port: fuser -k xxxx/tcp with xxxx the number of the port, or restart jupyter kernel that launched it
+
+
+resources monitor: btop
+GPU monitor: nvtop or watch -n 1 nvidia-smi
