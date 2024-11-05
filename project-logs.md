@@ -30,3 +30,14 @@ Pbs solved :heavy_check_mark::
 
 Pbs encountered:
 - take ages to run my code, don't know why yet. Just hope it's not because of my small question to the LLM. Answer when he'll be down
+
+
+# 05.11:
+## Julia: 
+### Current goal: evaluate the feasibility of our point 3 (i.e. collecting new data on 2024 using LLMs). Have to check if LLMs can have a ""human"" behaviour.
+#### Intermediate goal: make work those bloody LLMs locally :heavy_check_mark: 
+Tasks done:
+- run the code of Jan: it works! :heavy_check_mark: 
+
+Pbs solved :heavy_check_mark::
+- no need to use lqml
