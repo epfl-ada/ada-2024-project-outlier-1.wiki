@@ -10,3 +10,4 @@ GPU monitor: `nvtop` or `watch -n 1 nvidia-smi`
 
 # Ollama
 Pour installer un model: `docker exec -it <CONTAINER_NAME> ollama run <MODEL>`
+https://github.com/ollama/ollama/issues/1954
