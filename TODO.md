@@ -1,0 +1,1 @@
+- trouver l'équivalence des catégories
