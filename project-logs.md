@@ -29,7 +29,7 @@ Pbs solved :heavy_check_mark::
 - find out that if I close everything but codium on my PC, I can dw relatively large models :heavy_check_mark: 
 
 Pbs encountered:
-- take ages to run my code, don't know why yet. Just hope it's not because of my small question to the LLM. Answer when he'll be down
+- take ages to run my code, don't know why yet. Just hope it's not because of my small question to the LLM. Answer when he'll be done
 
 
 # 05.11:
@@ -41,3 +41,41 @@ Tasks done:
 
 Pbs solved :heavy_check_mark::
 - no need to use lqml
+
+
+
+# 08/09/10.11:
+## Julia: 
+### Current goal: evaluate the feasibility of our point 3 (i.e. collecting new data on 2024 using LLMs). Have to check if LLMs can have a ""human"" behaviour.
+#### Intermediate goal: make work cuda :heavy_check_mark: 
+#### Intermediate goal: make play the LLMs on selected games :negative_squared_cross_mark:
+ 
+Tasks done:
+- managed to charge the model on my GPU (at least what fits in) :heavy_check_mark: 
+- launch LLMs games :heavy_check_mark:  
+
+Pbs solved :heavy_check_mark::
+- cuda works
+
+Pbs encountered:
+- take ages to run my code, because the model is too big to fully fit on my GPU, so runs half on my CPU: no solution to that :negative_squared_cross_mark: 
+- killed the task by mistake after 40h of run, no save :negative_squared_cross_mark: 
+
+# 11.11:
+## Team meeting:
+- Ju does part. 1
+- E and G on part. 2 (already well advanced) 
+- A part. 3
+- Jan on LLMs
+
+# 12.11
+## Julia
+### Goal: part. 1
+### intermediate goal: analyse categories of articles
+
+Tasks done:
+- cleaned the cat. because many articles belong to several cat. :heavy_check_mark: 
+- tried to plot the Sankey diag.
+
+Pbs encountered:
+- my computer doesn't like the Sankey diag. :negative_squared_cross_mark: --> see doc online
