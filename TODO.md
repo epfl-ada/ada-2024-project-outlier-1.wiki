@@ -1,1 +1,2 @@
-- trouver l'équivalence des catégories
+- trouver l'équivalence des catégories (si possible)
+- re-run scrapping.ipynb (takes ~2h)
